@@ -1,6 +1,8 @@
-## [Flutter 中文API文档](https://docs.flutter.kim)
+## Flutter API 翻译组
 
 目前(2018.5.13) Flutter与Dart的API文档还没有中文翻译，因此打算制作一个中文文档站点方便大家查阅，希望能对大家有所帮助。如果急需翻译某一部分或向我提供建议，请提交[issue](https://github.com/creatint/flutter/issues/new)。
+
+[docs.flutter.kim](https://docs.flutter.kim)
 
 ### 催更方式
 1. 可提交催更[issue](https://github.com/creatint/flutter/issues/new)
