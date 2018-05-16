@@ -36,7 +36,7 @@
  - implements 实现
  - implemented by 实现者
  - enum 枚举
- - typedef 定义
+ - typedef 类型定义
  - mixin 混入
  - widget 组件
 
