@@ -38,7 +38,7 @@
  - enum 枚举
  - typedef 类型定义
  - mixin 混入
- - widget 组件
+ - widget 控件（之前用的是`组件`，翻译时搜索一下，把`组件`统一替换为`控件`）
 
 ### 编程交流群
 [QQ群495873227](//shang.qq.com/wpa/qunwpa?idkey=b34e5d3956950dc053efdd7aef63ef75151c01cfff48a951c8fc53d6349b454a)
