@@ -40,5 +40,15 @@
  - mixin 混入
  - widget 控件（之前用的是`组件`，翻译时搜索一下，把`组件`统一替换为`控件`）
 
+### 已翻译文件
+
+#### widget
+[Column](https://docs.flutter.kim/widgets/Column-class.html),
+[Row](https://docs.flutter.kim/widgets/Row-class.html),
+[Expanded](https://docs.flutter.kim/widgets/Expanded-class.html)
+
+### foundation
+[Key](https://docs.flutter.kim/foundation/Key-class.html)
+
 ### 编程交流群
 [QQ群495873227](//shang.qq.com/wpa/qunwpa?idkey=b34e5d3956950dc053efdd7aef63ef75151c01cfff48a951c8fc53d6349b454a)
