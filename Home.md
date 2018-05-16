@@ -34,7 +34,7 @@
  - constant 常量
  - inheritance 继承
  - implements 实现
- - inplemented by 实现者
+ - implemented by 实现者
  - enum 枚举
  - typedef 定义
  - mixin 混入
