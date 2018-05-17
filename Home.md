@@ -45,6 +45,7 @@
 ### 已翻译文件
 
 #### widget
+[Widget](https://docs.flutter.kim/widgets/Widget-class.html),
 [Column](https://docs.flutter.kim/widgets/Column-class.html),
 [Row](https://docs.flutter.kim/widgets/Row-class.html),
 [Expanded](https://docs.flutter.kim/widgets/Expanded-class.html)
